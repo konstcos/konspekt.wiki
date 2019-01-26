@@ -3,6 +3,8 @@
     node 8.12.0 version
 
 # Посортировать
+и разбить на файлы
+
 
 php artisan serve --host=192.168.1.101 --port=8113
 
